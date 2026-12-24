@@ -104,7 +104,6 @@ const streamingInfo = {
         url: 'https://rumble.com/live-hls-dvr/6WCg1VhuxAw/playlist.m3u8?level=0',
         suffix: 'FHD',
       },
-      { url: 'https://cco-streamer2.cdn.3bbtv.com:8443/3bb/live/23/23.mpd', priority: 8 },
       { url: 'https://cri-streamer3.cdn.3bbtv.com:8443/3bb/live/23/23.mpd', priority: 7 },
       { url: 'https://iptv36.vercel.app/nosignal.m3u8?ch=workpoint', priority: 1, suffix: '[เสีย]' },
     ],
@@ -211,6 +210,7 @@ const streamingInfo = {
     logo: 'https://iptv36.vercel.app/logo/ch3.png',
     // tvgId: '3HD.th',
     sources: [
+      { url: 'https://cco-streamer1.cdn.3bbtv.com:8443/3bb/live/33/33.mpd', suffix: 'FHD' },
       { url: 'https://live-us1.thaimomo.com/live-as/ch3hd-3/playlist.m3u8' },
       { url: 'https://iptv36.vercel.app/nosignal.m3u8?ch=ch3', priority: 1, suffix: '[เสีย]' },
     ],

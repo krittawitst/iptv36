@@ -2,7 +2,7 @@ const playlistV1 = {
   filename: 'playlist-v1.m3u',
   channelList: [
     // 1-10
-    ['blank', 1],
+    ['workpoint', 1],
     ['nbt'],
     ['thaipbs'],
     ['blank', 4],
@@ -16,7 +16,7 @@ const playlistV1 = {
     // 11-20
     ['blank', 11],
     ['thairath', 1],
-    ['workpoint', 3],
+    ['ch3', 1],
     ['amarin', 1],
     ['blank', 15],
     ['tnn16'],
@@ -76,6 +76,7 @@ const channelListWithBackupChannel = [
 
   // 21-30
   ['ch3'],
+  ['ch3', 1],
   ['amarin'],
   ['amarin', 1],
   ['ch7'],
