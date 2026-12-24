@@ -13,7 +13,7 @@ const streamingInfo = {
     // tvgId: 'NBT',
     sources: [
       {
-        url: 'https://cdn-edge.iiptvcdn.com/live_event/smil:1180-0c9c-ad1f-4e5d-aa48.smil/playlist.m3u8',
+        url: 'https://cdn-edge.iiptvcdn.com/live_event/smil:f180-054a-38d7-ce66-f7cf.smil/playlist.m3u8',
         suffix: 'FHD',
       },
       { url: 'https://iptv36.vercel.app/nosignal.m3u8?ch=nbt', suffix: '[เสีย]' },
@@ -36,8 +36,7 @@ const streamingInfo = {
     logo: 'https://iptv36.vercel.app/logo/tv5.png',
     // tvgId: 'TV5.th',
     sources: [
-      { url: 'https://639bc5877c5fe.streamlock.net/tv5hdlive/tv5hdlive/playlist.m3u8', suffix: 'FHD' },
-      // { url: 'https://cri-streamer3.cdn.3bbtv.com:8443/3bb/live/5/5.mpd', suffix: 'FHD', priority: 29 },
+      { url: 'https://nodelive.thaitv5hd.com/hls/tv5hdlive-for-thaitv5hdcom/master.m3u8', suffix: 'FHD' },
       { url: 'https://iptv36.vercel.app/nosignal.m3u8?ch=tv5', suffix: '[เสีย]' },
     ],
   },
@@ -102,7 +101,7 @@ const streamingInfo = {
     // tvgId: 'WORKPOINT.th',
     sources: [
       {
-        url: 'https://live-global-cdn-v02.sooplive.com/live-stmc-39/auth_master_playlist.m3u8?aid=.A32.pxqRXFPZNcY9Qg1.PSH35y2znjGtrubaQBZaqWRxrLRg3BC03YvkNjdNfLm8faJ4lJ1aWzVdqiPY93aU7XOaaLDUxla6xN2O-Xxfx1vwuGQDWBST8xbhFbTfaBvMG_PnD_H_oW0BQZ74SUcQ5wRYICDn4oM66ce0ZUS1WOqjXwMi2-A1evzVFCKTb87KiDuVSLSwmJpaq5O0FLWP_oA8bh1Qa-aOy-YqPaHxzg',
+        url: 'https://rumble.com/live-hls-dvr/6WCg1VhuxAw/playlist.m3u8?level=0',
         suffix: 'FHD',
       },
       { url: 'https://cco-streamer2.cdn.3bbtv.com:8443/3bb/live/23/23.mpd', priority: 8 },
@@ -116,7 +115,7 @@ const streamingInfo = {
     logo: 'https://iptv36.vercel.app/logo/true4u.png',
     // tvgId: 'TRUE4U.th',
     sources: [
-      { url: 'https://iptv36.vercel.app/api/true4u.m3u8?channel=true4u', suffix: 'HD' },
+      { url: 'https://live-us1.thaimomo.com/live-as/chTrue4u-2/playlist.m3u8' },
       // { url: 'https://iptv36.vercel.app/nosignal.m3u8?ch=true4u', priority: 1, suffix: '[เสีย]' },
     ],
   },
