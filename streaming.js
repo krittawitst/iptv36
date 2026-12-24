@@ -246,7 +246,7 @@ const streamingInfo = {
     logo: 'https://iptv36.vercel.app/logo/pptv.png',
     // tvgId: 'PPTV.th',
     sources: [
-      { url: 'https://www.livedoomovies.com:4431/02_PPTVHD_720p/playlist.m3u8', suffix: 'HD' },
+      { url: 'https://cco-streamer1.cdn.3bbtv.com:8443/3bb/live/36/36.mpd', suffix: 'FHD' },
       { url: 'https://iptv36.vercel.app/nosignal.m3u8?ch=pptv', priority: 1, suffix: '[เสีย]' },
     ],
   },
