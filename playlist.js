@@ -5,7 +5,7 @@ const playlistV1 = {
     ['blank', 1],
     ['nbt'],
     ['thaipbs'],
-    ['true4u', 1],
+    ['blank', 4],
     ['tv5'],
     ['blank', 6],
     ['tsports'],
@@ -16,14 +16,14 @@ const playlistV1 = {
     // 11-20
     ['blank', 11],
     ['thairath', 1],
-    ['workpoint', 1],
+    ['workpoint', 3],
     ['amarin', 1],
-    ['ch7', 1],
+    ['blank', 15],
     ['tnn16'],
     ['blank', 17],
     ['blank', 18],
     ['blank', 19],
-    ['tptv', 1],
+    ['blank', 20],
 
     // 21-30
     ['nation', 1],

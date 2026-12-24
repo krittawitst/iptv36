@@ -188,7 +188,7 @@ const getEpgDataFromTrueId = async () => {
     true4u: 'true4u',
     gmm25: 'gmm25',
     ch8: 'ch8',
-    mono29: 'mono29',
+    'monomax-sports': 'mono29',
     '9mcot-hd': 'mcot',
     'one-hd': 'one',
     'thairathtv-hd': 'thairath',
