@@ -116,8 +116,8 @@ const streamingInfo = {
     logo: 'https://iptv36.vercel.app/logo/true4u.png',
     // tvgId: 'TRUE4U.th',
     sources: [
-      { url: 'https://iptv36.vercel.app/api/true.m3u8?channel=true4u', suffix: 'HD' },
-      { url: 'https://iptv36.vercel.app/nosignal.m3u8?ch=true4u', priority: 1, suffix: '[เสีย]' },
+      { url: 'https://iptv36.vercel.app/api/true4u.m3u8?channel=true4u', suffix: 'HD' },
+      // { url: 'https://iptv36.vercel.app/nosignal.m3u8?ch=true4u', priority: 1, suffix: '[เสีย]' },
     ],
   },
 
