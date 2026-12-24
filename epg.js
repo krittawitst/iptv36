@@ -89,6 +89,7 @@ const getEpgDataFromNbtc = async () => {
 };
 
 const getEpgDataFrom3bb = async () => {
+  return [];
   console.log('Fetching epg data from 3BB...');
 
   // mapping tvg id
@@ -177,17 +178,24 @@ const getEpgDataFromTrueId = async () => {
 
   const channelSlugToChannelKey = {
     nbt: 'nbt',
+    thaipbs: 'thaipbs',
     ch5: 'tv5',
     't-sports-7-sd': 'tsports',
+    tptv: 'tptv',
+    tnn16: 'tnn16',
+    nationtv: 'nation',
     workpointtv: 'workpoint',
+    true4u: 'true4u',
+    gmm25: 'gmm25',
+    ch8: 'ch8',
+    mono29: 'mono29',
+    '9mcot-hd': 'mcot',
+    'one-hd': 'one',
+    'thairathtv-hd': 'thairath',
+    'ch3-hd': 'ch3',
+    'amarintv-hd': 'amarin',
+    'ch7-hd': 'ch7',
     'pptv-hd': 'pptv',
-    // truepremierfootballhd1: 'premier1',
-    // truepremierfootballhd2: 'premier2',
-    // truepremierfootballhd3: 'premier3',
-    // truepremierfootballhd4: 'premier4',
-    // truepremierfootballhd5: 'premier5',
-    // 'truesport-hd': 'truesportshd1',
-    // 'truesport-hd-2': 'truesportshd2',
   };
 
   // send request
@@ -244,8 +252,8 @@ const getEpgDataFromTrueId = async () => {
       const programStartStr = `${program.start_date.slice(0, 19).replace(/-|:|T/g, '')} +0000`;
       const programEndStr = `${program.end_date.slice(0, 19).replace(/-|:|T/g, '')} +0000`;
       const programTitle = program.title ? program.title.trim() : 'No Program Name';
-      let programDescription = (program.info && program.info.synopsis_th) || '';
-      programDescription = programDescription ? `${programDescription} (from trueID)` : 'from trueID';
+      const programDescription = (program.info && program.info.synopsis_th) || '';
+      // programDescription = programDescription ? `${programDescription} (from trueID)` : 'from trueID';
       epgData.push({
         programStartStr,
         programEndStr,

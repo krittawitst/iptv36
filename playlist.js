@@ -43,7 +43,7 @@ const playlistV1 = {
     ['ch3'],
     ['amarin'],
     ['ch7'],
-    ['pptv'],
+    ['blank', 36],
   ],
 };
 
@@ -79,7 +79,7 @@ const channelListWithBackupChannel = [
   ['amarin'],
   ['amarin', 1],
   ['ch7'],
-  ['pptv'],
+  // ['pptv'],
 ];
 
 const playlistV2 = {
