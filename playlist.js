@@ -14,7 +14,7 @@ const playlistV1 = {
     ['tptv'],
 
     // 11-20
-    ['nbtcentral'],
+    ['blank', 11],
     ['thairath', 1],
     ['workpoint', 1],
     ['amarin', 1],
@@ -63,9 +63,11 @@ const channelListWithBackupChannel = [
   // 11-20
   ['true4u'],
   ['gmm25'],
+  ['gmm25', 1],
   ['ch8'],
   ['ch8', 1],
   ['mono29'],
+  ['mono29', 1],
   ['mcot'],
   ['mcot', 1],
   ['one'],

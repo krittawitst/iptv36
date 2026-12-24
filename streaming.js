@@ -47,7 +47,7 @@ const streamingInfo = {
     // tvgId: 'TSPORT7.th',
     sources: [
       { url: 'https://live-us1.thaimomo.com/live-as/chtsport-1/playlist.m3u8' },
-      { url: 'https://iptv36.vercel.app/nosignal.m3u8?ch=tsports', suffix: '[เสีย]' },
+      { url: 'https://iptv36.vercel.app/nosignal.m3u8?ch=tsports', priority: 1, suffix: '[เสีย]' },
     ],
   },
 
@@ -58,17 +58,17 @@ const streamingInfo = {
     sources: [{ url: 'https://tv-live.tpchannel.org/live/tv_1080p.m3u8?vhost=tv-live.tpchannel.org', suffix: 'FHD' }],
   },
 
-  nbtcentral: {
-    channelName: 'NBT Central',
-    logo: 'https://iptv36.vercel.app/logo/nbt.png?v=4',
-    sources: [
-      {
-        url: 'https://cdn-edge.iiptvcdn.com/live_event/smil:6ee0-5126-0cee-7ba2-18b7.smil/playlist.m3u8',
-        suffix: 'FHD',
-      },
-      { url: 'https://iptv36.vercel.app/nosignal.m3u8?ch=nbtcentral', suffix: '[เสีย]' },
-    ],
-  },
+  // nbtcentral: {
+  //   channelName: 'NBT Central',
+  //   logo: 'https://iptv36.vercel.app/logo/nbt.png?v=4',
+  //   sources: [
+  //     {
+  //       url: 'https://cdn-edge.iiptvcdn.com/live_event/smil:6ee0-5126-0cee-7ba2-18b7.smil/playlist.m3u8',
+  //       suffix: 'FHD',
+  //     },
+  //     { url: 'https://iptv36.vercel.app/nosignal.m3u8?ch=nbtcentral', suffix: '[เสีย]' },
+  //   ],
+  // },
 
   tnn16: {
     channelName: 'TNN16',
@@ -97,7 +97,7 @@ const streamingInfo = {
 
   workpoint: {
     channelName: 'Workpoint TV',
-    logo: 'https://iptv36.vercel.app/logo/workpoint.png',
+    logo: 'https://iptv36.vercel.app/logo/workpoint.webp',
     // tvgId: 'WORKPOINT.th',
     sources: [
       {
@@ -150,8 +150,8 @@ const streamingInfo = {
     logo: 'https://iptv36.vercel.app/logo/monomax.png',
     // tvgId: 'MONO.th',
     sources: [
+      { url: 'https://live-us1.thaimomo.com/live-as/chmono29-2/playlist.m3u8', priority: 20 },
       { url: 'https://cri-streamer3.cdn.3bbtv.com:8443/3bb/live/29/29.mpd' },
-      { url: 'https://live-us1.thaimomo.com/live-as/chmono29-2/playlist.m3u8' },
       { url: 'https://iptv36.vercel.app/nosignal.m3u8?ch=mono29', priority: 1, suffix: '[เสีย]' },
     ],
   },
